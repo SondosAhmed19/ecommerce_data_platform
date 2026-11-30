@@ -1,0 +1,8 @@
+order_id,customer,price,quantity,total_amount
+101,Ahmed,100.0,2,200.0
+102,Sara,200.0,1,200.0
+103,Mona,50.0,3,150.0
+104,Ali,150.0,2,300.0
+106,Nada,80.0,2,160.0
+107,Hany,120.0,1,120.0
+109,Karim,75.0,4,300.0

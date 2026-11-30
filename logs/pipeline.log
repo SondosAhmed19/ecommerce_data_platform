@@ -1,0 +1,19 @@
+
+LOG_FILE = LOG_DIR / "pipeline.log"
+
+logging.basicConfig(
+    filename=LOG_FILE,
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
+
+2026-11-30 09:22:37,062 - INFO - Pipeline started
+2026-11-30 09:22:37,062 - ERROR - Pipeline failed
+Traceback (most recent call last):
+  File "d:\Data_Engineer\Projects\ecommerce_data_platform\etl_pipeline.py", line 116, in main
+    orders = extract_data(INPUT_FILE)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Data_Engineer\Projects\ecommerce_data_platform\etl_pipeline.py", line 18, in extract_data
+    with open(
+         ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'd:\\Data_Engineer\\Projects\\ecommerce_data_platform\\data\\orders.csv'

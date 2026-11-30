@@ -1,0 +1,4 @@
+order_id,reason
+105,could not convert string to float: 'invalid'
+108,Invalid quantity
+101,Duplicate order ID

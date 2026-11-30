@@ -1,0 +1,11 @@
+order_id,customer,price,quantity
+101,Ahmed,100,2
+102,Sara,200,1
+103,Mona,50,3
+104,Ali,150,2
+105,Omar,invalid,1
+106,Nada,80,2
+107,  Hany  ,120,1
+108,Laila,90,0
+109,Karim,75,4
+101,Ahmed,100,2
